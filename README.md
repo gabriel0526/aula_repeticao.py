@@ -26,3 +26,25 @@ while len(list) < 3:
     elif len(list) == 3 and senha != senha_correta:
         print(False)  
 
+ex2 for somar impares
+
+inicio = int(input("Digite o inicio: "))
+fim = int(input("Digite o fim: "))
+soma = 0
+for numero in range (inicio, fim + 1):
+    if numero % 2 != 0:
+        soma = soma + numero
+
+print(soma)        
+
+ex4 fizzbuzz:
+
+for numero in range(1, n + 1):
+    if numero % 3 == 0 and numero % 5 == 0:
+        print("Fizzbuzz")
+    elif numero % 3 == 0:
+        print("Fizz")
+    elif numero % 5 == 0:
+        print("Buzz")
+    else:
+        print(numero)            
